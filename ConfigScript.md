@@ -1,4 +1,4 @@
-## User configuration file for Systemless Debloater (REPLACE) Magisk Module
+## User configuration file for Systemless Debloater Magisk Module
 
 The configuration (config) file is just a list of the app(s) you want to keep from running on boot.<br>
 This list will be imported when the module is installed.<br>
@@ -9,14 +9,14 @@ Your configuration file needs to be in located in the `Download` directory on th
 _Normally `/sdcard/Download/`_
 
 Your configuration file needs to be named one of the following.
-- `sDebloater_config`
-- `sDebloater-config.txt`
+- `SystemlessDebloater.cfg`
 
-<!---
+<!--
+- `sDebloater-config.txt`
 - `SystemlessDebloaterList.sh`
--->
 
 _`sDebloater_config` will take precedence if multiple config files are found._
+-->
 
 #### Note:
 The original configuration file format has been depreciated.<br>
@@ -76,8 +76,8 @@ _Remove Calculator, Chrome, YouTube and YT Music._<br>
 _Google QuickSearch (Velvet) will not be imported since it is marked as a comment._
 
 ```
-## User configuration file for Systemless Debloater (REPLACE) Magisk Module
-## Copyright (c) zgfg @ xda-developers, 2020-2022
+## User configuration file for Systemless Debloater Magisk Module
+## Copyright (c) zgfg @ xda-developers.
 
 Calculator
 CalculatorGooglePrebuilt
@@ -105,8 +105,8 @@ _Remove Calculator, Chrome, YouTube and YT Music._<br>
 _Google QuickSearch (Velvet) will not be imported since it is marked as a comment._
 
 ```
-## User configuration file for Systemless Debloater (REPLACE) Magisk Module
-## Copyright (c) zgfg @ xda-developers, 2020-2022
+## User configuration file for Systemless Debloater Magisk Module
+## Copyright (c) zgfg @ xda-developers.
 
 ## List of stock apps for debloating:
 
@@ -132,5 +132,4 @@ YouTubeMusicPrebuilt
 ```
 ---
 
----
-#### Systemless Debloater (REPLACE) Magisk Module. Copyright (c) zgfg @ xda-developers.
+#### Systemless Debloater Magisk Module. Copyright (c) zgfg @ xda-developers.

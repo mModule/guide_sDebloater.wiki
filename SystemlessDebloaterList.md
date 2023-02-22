@@ -1,4 +1,4 @@
-## SystemlessDebloaterList file for Systemless Debloater (REPLACE) Magisk Module
+## SystemlessDebloaterList file for Systemless Debloater Magisk Module
 
 Originally this module required a configuration file named `SystemlessDebloaterList.sh` that was sourced when the module was installed.<br>
 The installation script looked for a _varable_ from this file.<br>
@@ -8,6 +8,8 @@ This could be confusing to users who are not fimilular with shell script code.<b
 The updated configuration file format is easier and more user friendly.<br>
 See [[User configuration file|ConfigScript]] for more information.<br>
 
+<!--
+
 ##### Note:
 The current version of this module will look for _in-order_ the following configuration files.
 - `sDebloater_config`
@@ -15,6 +17,8 @@ The current version of this module will look for _in-order_ the following config
 - `SystemlessDebloaterList.sh`
 
 _`sDebloater_config` will take precedence if multiple config files are found._<br>
+
+-->
 
 ---
 
@@ -86,5 +90,4 @@ YouTubeMusicPrebuilt"
 
 ---
 
----
-#### Systemless Debloater (REPLACE) Magisk Module. Copyright (c) zgfg @ xda-developers.
+#### Systemless Debloater Magisk Module. Copyright (c) zgfg @ xda-developers.

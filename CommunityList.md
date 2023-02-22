@@ -1,11 +1,12 @@
 ## Community List.<br>
 
-_List of applications that can be "Debloated"._<br>
+This is a list of applications that can be "Debloated".<br>
 _This is a community supported list._
+
 ---
 
 ```
-## User configuration file for Systemless Debloater (REPLACE) Magisk Module
+## User configuration file for Systemless Debloater Magisk Module
 ## Copyright (c) zgfg @ xda-developers.
 
 
@@ -99,7 +100,7 @@ Netflix_activation
 
 ```
 
----
 
 ---
-#### Systemless Debloater (REPLACE) Magisk Module. Copyright (c) zgfg @ xda-developers.
+
+#### Systemless Debloater Magisk Module. Copyright (c) zgfg @ xda-developers.
