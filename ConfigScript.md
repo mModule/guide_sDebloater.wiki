@@ -12,9 +12,9 @@ Your configuration file needs to be named
 - `SystemlessDebloater.cfg`
 
 <!--
-- `SystemlessDebloaterList.sh`
+-`SystemlessDebloaterList.sh`
 
-_`SystemlessDebloater.cfg` will take precedence if multiple config files are found._
+-`SystemlessDebloater.cfg` will take precedence if multiple config files are found._
 -->
 
 #### Note:
