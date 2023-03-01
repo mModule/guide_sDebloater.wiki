@@ -8,14 +8,13 @@ This list will be imported when the module is installed.<br>
 Your configuration file needs to be in located in the `Download` directory on the device.<br>
 _Normally `/sdcard/Download/`_
 
-Your configuration file needs to be named one of the following.
+Your configuration file needs to be named
 - `SystemlessDebloater.cfg`
 
 <!--
-- `sDebloater-config.txt`
 - `SystemlessDebloaterList.sh`
 
-_`sDebloater_config` will take precedence if multiple config files are found._
+_`SystemlessDebloater.cfg` will take precedence if multiple config files are found._
 -->
 
 #### Note:
@@ -68,7 +67,7 @@ The imported list would be identical to this config file.
 ---
 
 You can add comments (notes) to the config file.<br>
-Comments are marked by the `#` symble.<br>
+Comments are marked by the `#` symbol.<br>
 _Comments will not be imported._<br>
 
 Example:<br>
