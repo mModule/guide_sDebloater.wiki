@@ -1,9 +1,10 @@
-## NieznanaNikomu
+## NieznanyNikomu_Ferro
 ## CUSTOM DEBLOAT LIST (PPUI_5.0/ANDROID13)(FIX SYSTEM_UI-Not responding))
 
-## POTENCJALNA LISTA
+## LIST OF SURVIVAL ShitGoogle
 ## OSZCZEDZONYCH
 #####
+
 #AntHalService     # HAL SERVICE
 #GooglePartnerSetup   # GOOGLE PARTNER(MAY CAUSE PROBLEMS)
 #BookmarkProvider  # GOOGLE
@@ -34,14 +35,6 @@ TouchAssistant
 Traceur
 wps-lite
 YellowPage
-
-## Google
-Chrome                          # Chrome Browser
-Chrome-Stub                     # Chrome Browser Stub
-Velvet                          # Google Quick Search
-YouTubeMusicPrebuilt            # Google YouTube Musi
-
-## Xiaom
 MiBrowserGlobal
 MiBrowserGlobalVendor
 MiCreditInStub
@@ -57,7 +50,17 @@ MiuiBrowserGlobal
 MiuiBugReport
 MiuiDaemon
 
+
+## Google
+#####
+
+Chrome                          # Chrome Browser
+Chrome-Stub                     # Chrome Browser Stub
+Velvet                          # Google Quick Search
+YouTubeMusicPrebuilt            # Google YouTube Music
+
 ## Facebook
+#####
 facebook-appmanager
 facebook-installer
 facebook-services
