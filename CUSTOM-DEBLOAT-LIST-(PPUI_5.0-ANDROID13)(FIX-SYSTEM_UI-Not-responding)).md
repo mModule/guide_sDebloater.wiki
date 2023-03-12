@@ -1,27 +1,23 @@
-## NieznanaNikomu czarna lista SMIECI
-## DO WYJEBANIA W ETER!
+## NieznanaNikomu
+## CUSTOM DEBLOAT LIST (PPUI_5.0/ANDROID13)(FIX SYSTEM_UI-Not responding))
 
 ## POTENCJALNA LISTA
 ## OSZCZEDZONYCH
 #####
-#AntHalService     #Ujogle
-#GooglePartnerSetup   #Ujogle
-#BookmarkProvider  # Ujogle
-#PartnerBookmarksProvider     #Ujogle
-#Calculator                        #Kalkulator
-#YouTube                         #YouTube
+#AntHalService     # HAL SERVICE
+#GooglePartnerSetup   # GOOGLE PARTNER(MAY CAUSE PROBLEMS)
+#BookmarkProvider  # GOOGLE
+#PartnerBookmarksProvider     #GOOGLE
 #Health                   #TRYB TURBO
-#PaymentService     #USLUGI PŁATNOŚCI
-#Turbo     #TurboDrugie?
-#uceShimService     #Jakies uslugi
-#VsimCore    #COS Z SIM
-#CalculatorGooglePrebuilt        # Google Calculator
+#PaymentService     # GOOGLE PAY
+#Turbo     #Turbo Mode
+#uceShimService     # SERVICES UCEShim
+#VsimCore    # V sim core
 
-
-##XIAOMI MI SMIECI
+##XIAOMI MI Bloatware
 #########
 
-Browser
+Browser 
 BTProductionLineTool
 CatchLog
 HybridAccessory
