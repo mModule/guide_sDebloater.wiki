@@ -63,7 +63,14 @@ YouTube                         # Google YouTube
 YouTubeMusicPrebuilt            # Google YouTube Music
 
 ## LineageOS
+Camera2                         # LineageOS Camera
+DeskClock                       # LineageOS Clock
+Eleven                          # LineageOS Music
+Etar                            # LineageOS Calendar
 ExactCalculator                 # LineageOS Calculator
+Gallery2                        # LineageOS Gallery
+Jelly                           # LineageOS Browser
+Recorder                        # LineageOS Recorder
 
 ## Oppo (including OnePlus & RealMe)
 
